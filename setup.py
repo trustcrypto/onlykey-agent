@@ -12,7 +12,7 @@ except IOError:
 
 setup(
     name='onlykey-agent',
-    version='1.1.17',
+    version='1.1.18',
     description='Using OnlyKey as hardware SSH/GPG agent',
     long_description=long_description,
     long_description_content_type='text/markdown',
@@ -26,8 +26,8 @@ setup(
     },
     scripts=['onlykey_agent.py'],
     install_requires=[
-        'lib-agent>=1.0.9',
-        'onlykey>=1.3.0'
+        'lib-agent>=1.0.10',
+        'onlykey>=1.3.2'
     ],
     python_requires='>=3.10',
     platforms=['POSIX'],
